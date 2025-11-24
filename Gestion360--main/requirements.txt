@@ -1,0 +1,8 @@
+streamlit
+opencv-python-headless
+numpy
+face-recognition
+mysql-connector-python
+gTTS
+SpeechRecognition
+streamlit-mic-recorder
